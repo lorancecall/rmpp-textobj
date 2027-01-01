@@ -117,8 +117,9 @@ An edit on T (T current) is A', B' on T: one group of 2.
   overlapping, the object is selected and pushed (moveSelectedItems + applyPendingEdit, one more step in the
   conversion's group); no room near, the whole conversion group is undone (a message).
 - A move or resize on Text objects: pushed the same way inside the same pending edit, so the move and the push are
-  one step (`moveSelectedItems` adds to the pending edit: probed). It waits for the pen to be up after the last
-  change (`penHandler.timeSincePenUp()` restarts at each lift: probed). A selected group is pushed as one block,
+  one step (`moveSelectedItems` adds to the pending edit: probed). It waits until the selection is let go:
+  one of SceneSelectionHandler's MouseAreas is `pressed` while it is dragged (`penHandler.timeSincePenUp()` does not
+  see a selection drag: probed). A selected group is pushed as one block,
   each object checked against the others' boxes (not one box around the group). With no room near for all of
   them, the move is put back (`cancelPendingEdit`: no step, probed) and the selection ended (a further move of it
   after a cancel is not committed: probed).

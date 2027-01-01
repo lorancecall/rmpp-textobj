@@ -32,9 +32,3 @@ Glyphs: every language's glyphs come from [rmpp-lang](https://github.com/lorance
 space only (`glyphs.json`). Text with characters that no installed glyph file has is not turned into an object: the
 edit box names the characters and OK stays off until they are removed or their language is added (Settings >
 Languages).
-
-Glyphs: every language's glyphs come from [rmpp-lang](https://github.com/lorancecall/rmpp-lang)'s language add-ons
-(`glyphs.rmgl`, one file per language: Korean, Chinese, Japanese, Cyrillic, ...); this package carries ASCII and the
-space only (`glyphs.json`). Text with characters that no installed glyph file has is not turned into an object: the
-edit box names the characters and OK stays off until they are removed or their language is added (Settings >
-Languages).
